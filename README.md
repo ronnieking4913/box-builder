@@ -11,7 +11,7 @@ What this project needs to do, based on the original IKEA Kallax drawer organize
 3. **Customizable size.** The user can choose any number of cells along X and along Y, including sizes the original pack doesn't have. Example: the pack has a 5x3 but no 3x5. A 3x5 must be 3 cells along X and 5 along Y, not a rotated 5x3, so its rectangles still line up with the grid.
 4. **Match the original design.** Generated containers should match the originals' walls, floor, top ledge and label slot, so they look and stack like the rest of the set.
 5. **Label slot.** Support the slot the printed labels slide into, on the back edge or the left edge, or no slot.
-6. **Export printable STLs.** Download a watertight STL ready for a slicer, named like the originals (e.g. `Drawer organizer - Container 3x5.stl`).
+6. **Export printable STLs.** Download a watertight STL ready for a slicer, named like the originals with "Custom" in front (e.g. `Custom Drawer organizer - Container 3x5.stl`).
 7. **Preview before printing.** Show the model in 3D, with the option to overlay an original STL to compare.
 
 Nice to have:
@@ -50,7 +50,7 @@ npm run lint     # run oxlint
 
 - **Container tab:** set the number of cells along X and along Y, the height, the label slot (back edge, left edge or none) and optional dividers between cells. A top-down footprint diagram shows which way the cells run.
 - **Grid tab:** generate a base grid of any size.
-- **Export STL:** downloads the model, named like the originals (e.g. `Drawer organizer - Container 3x5.stl`).
+- **Export STL:** downloads the model, named like the originals with "Custom" in front (e.g. `Custom Drawer organizer - Container 3x5.stl`).
 - **Reference STL overlay:** load an original STL to compare against the generated model.
 
 ## How sizes work

@@ -20,9 +20,9 @@ function App() {
 
   const handleExport = () => {
     if (mode === "container") {
-      exportGeometryAsStl(buildBoxGeometry(box), `Drawer organizer - Container ${box.cols}x${box.rows}.stl`);
+      exportGeometryAsStl(buildBoxGeometry(box), `Custom Drawer organizer - Container ${box.cols}x${box.rows}.stl`);
     } else {
-      exportGeometryAsStl(buildGridGeometry(grid), `Drawer organizer - Grid ${grid.cols}x${grid.rows}.stl`);
+      exportGeometryAsStl(buildGridGeometry(grid), `Custom Drawer organizer - Grid ${grid.cols}x${grid.rows}.stl`);
     }
   };
 
