@@ -1,0 +1,180 @@
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.viewer-container {
+  flex: 1;
+  min-width: 0;
+}
+
+.panel {
+  width: 320px;
+  flex-shrink: 0;
+  background: var(--panel-bg);
+  border-right: 1px solid var(--border);
+  padding: 24px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.panel h1 {
+  font-size: 24px;
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 10px;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.field span {
+  color: var(--text);
+}
+
+.field input[type="number"] {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  width: 100%;
+}
+
+.field input[type="file"] {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.dims {
+  font-size: 13px;
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+
+.export-btn,
+.clear-btn {
+  font: inherit;
+  font-size: 15px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.export-btn {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.reference {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.clear-btn {
+  margin-top: 8px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.tabs button {
+  flex: 1;
+  font: inherit;
+  font-size: 14px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-color: var(--accent, var(--border));
+}
+
+.field select {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin: 12px 0;
+  color: var(--text);
+}
+
+.advanced {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.advanced summary {
+  cursor: pointer;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+.footprint {
+  margin: 16px 0;
+}
+
+.footprint .outline {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1;
+}
+
+.footprint .cells rect {
+  fill: var(--accent-bg);
+  stroke: var(--text-h);
+  stroke-width: 0.75;
+}
+
+.footprint-caption {
+  font-size: 11px;
+  color: var(--text);
+  margin-top: 4px;
+}
